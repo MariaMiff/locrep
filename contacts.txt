@@ -1,6 +1,5 @@
 contact1
 contact2
-<<<<<<< HEAD
+HEAD
 contact3
-=======
->>>>>>> e4f7dcd (add 2)
+e4f7dcd (add 2)
